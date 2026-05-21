@@ -38,11 +38,11 @@ html, body, #root {
 }
 
 /* 
-  Each panel takes up 1 full viewport height. 
-  Since there are 4 panels, it creates 400vh of scrolling distance.
+  Each panel takes up 1.5 times the viewport height. 
+  This stretches the scrolling distance, slowing down the animation rate.
 */
 .panel {
-  height: 100vh;
+  height: 150vh;
   display: flex;
   flex-direction: column;
   align-items: center;

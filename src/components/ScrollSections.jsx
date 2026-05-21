@@ -20,6 +20,15 @@ export default function ScrollSections() {
         <h1>Section 4: The Conclusion</h1>
         <p>You have reached the end of the camera track.</p>
       </section>
+
+         <section className="panel">
+        <h1>Section 5: The Conclusion</h1>
+        <p>You have reached the end of the camera track.</p>
+      </section>
+         <section className="panel">
+        <h1>Section 6: The Conclusion</h1>
+        <p>You have reached the end of the camera track.</p>
+      </section>
     </div>
   );
 }
